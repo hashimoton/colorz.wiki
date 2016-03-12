@@ -4,3 +4,4 @@ Colorz
 
 Complex domain coloring
 
+.. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/z.png
