@@ -1,7 +1,48 @@
 *************************
-Colorz
+Colorz Gallery
 *************************
 
 Complex domain coloring
 
+
+============
+gallery
+============
+
+Default
+--------
+
 .. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/z.png
+
+by::
+  
+  $ colorz -s200x200
+
+It is equivalent to::
+
+  $ colorz -s200x200 z
+
+
+Mandelbrot Set
+----------------
+
+.. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/mandel.png
+
+by::
+  
+  $ colorz -r-2-1.5i,1+1.5i -i func.rb
+
+
+func.rb::
+  max = 100
+  c = z
+  z = 0+0i
+  
+  for i in 1..max
+    z = z*z + c
+    return i if z.abs >= 2
+  end
+  
+  return z
+
+
