@@ -80,7 +80,7 @@ Animations
 z to 1/z
 ----------------
 
-.. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/z-rev_z.gif
+.. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/z-いｎv_z.gif
 
 
 sin(z) to cos(z)
