@@ -72,4 +72,23 @@ func.rb::
   
   return z
 
+============
+Animations
+============
+
+
+z to 1/z
+----------------
+
+.. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/z-rev_z.gif
+
+
+sin(z) to cos(z)
+-----------------
+
+Mandelbrot Set
+----------------
+
+.. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/sin_z-cos_z.gif
+
 
