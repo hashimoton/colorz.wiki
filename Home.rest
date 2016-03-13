@@ -2,12 +2,12 @@
 Colorz Gallery
 *************************
 
-Complex domain coloring
+Complex domain colorings plotted with colorz.
 
 
-============
-gallery
-============
+=================
+One-Liners
+=================
 
 Default
 --------
@@ -23,6 +23,11 @@ It is equivalent to::
   $ colorz -s200x200 z
 
 
+==============
+Programmed
+==============
+
+
 Mandelbrot Set
 ----------------
 
@@ -34,6 +39,7 @@ by::
 
 
 func.rb::
+  
   max = 100
   c = z
   z = 0+0i
