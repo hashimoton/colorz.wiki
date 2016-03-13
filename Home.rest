@@ -23,6 +23,17 @@ It is equivalent to::
   $ colorz -s200x200 z
 
 
+Sine
+--------
+
+.. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/sinz.png
+
+by::
+  
+  $ colorz sin(z)
+
+
+
 ==============
 Programmed
 ==============
