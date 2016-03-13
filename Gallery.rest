@@ -2,7 +2,7 @@
 Colorz Gallery
 *************************
 
-Complex domain colorings plotted with colorz.
+The showcase of complex domain coloring plotted with colorz.
 
 
 =================
