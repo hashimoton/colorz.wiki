@@ -86,9 +86,6 @@ z to 1/z
 sin(z) to cos(z)
 -----------------
 
-Mandelbrot Set
-----------------
-
 .. image:: https://raw.githubusercontent.com/wiki/hashimoton/colorz/images/sin_z-cos_z.gif
 
 
